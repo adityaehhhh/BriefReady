@@ -1,0 +1,77 @@
+.conversation .pictures {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #8996b780;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.pictures summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.pictures summary svg {
+  display: inline;
+  vertical-align: middle;
+}
+.pictures fieldset {
+  min-width: 0;
+  border: 0;
+  margin: 1rem 0;
+  padding: 0;
+}
+.pictures :is(input, textarea, select, button) {
+  max-width: 100%;
+  margin-block: 0.4rem;
+  white-space: normal;
+}
+.pictures article {
+  margin-top: 1rem;
+  border-top: 1px solid #8996b780;
+  padding-top: 1rem;
+}
+.conversation .pictures .picframe {
+  display: block;
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  padding: 0;
+  margin: 1rem auto;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+}
+.pictures button.picframe {
+  cursor: crosshair;
+}
+.pictures .picframe img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.pictures .picdot {
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #2747d9;
+  color: white;
+  font: bold 14px sans-serif;
+  box-shadow: 0 1px 4px #17213c99;
+}
+.pictures .picnote {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+.pictures .picnote label {
+  min-width: 0;
+  flex: 1;
+}

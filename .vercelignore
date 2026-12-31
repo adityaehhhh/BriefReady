@@ -1,0 +1,13 @@
+test-results
+playwright-report
+*.log
+*.tsbuildinfo
+.env*
+.next
+node_modules
+supabase/.temp
+
+BriefReady-Walkthrough.mp4
+BriefReady-Dashboard.mp4
+BriefReady-Voiceover/
+BriefReady-Voiceover.zip

@@ -1,0 +1,17 @@
+{{ if eq .RedirectTo "http://127.0.0.1:3000/api/account?lang=Hinglish" "http://127.0.0.1:3421/api/account?lang=Hinglish" (printf "%s/api/account?lang=Hinglish" .SiteURL) }}
+<p>Isi browser mein link kholein. Agar aapne request nahi ki toh ignore karein.</p><a href="{{ .ConfirmationURL }}">BriefReady mein sign in karein</a>
+{{ else if eq .RedirectTo "http://127.0.0.1:3000/api/account?lang=Hindi" "http://127.0.0.1:3421/api/account?lang=Hindi" (printf "%s/api/account?lang=Hindi" .SiteURL) }}
+<p>साइन इन करने के लिए इसी ब्राउज़र में लिंक खोलें। आपने अनुरोध नहीं किया है तो यह संदेश अनदेखा करें।</p><a href="{{ .ConfirmationURL }}">BriefReady में साइन इन करें</a>
+{{ else if eq .RedirectTo "http://127.0.0.1:3000/api/account?lang=Bengali" "http://127.0.0.1:3421/api/account?lang=Bengali" (printf "%s/api/account?lang=Bengali" .SiteURL) }}
+<p>এই ব্রাউজারে লিঙ্ক খুলে সাইন ইন করুন। অনুরোধ না করলে বার্তাটি উপেক্ষা করুন।</p><a href="{{ .ConfirmationURL }}">BriefReady-তে সাইন ইন করুন</a>
+{{ else if eq .RedirectTo "http://127.0.0.1:3000/api/account?lang=Gujarati" "http://127.0.0.1:3421/api/account?lang=Gujarati" (printf "%s/api/account?lang=Gujarati" .SiteURL) }}
+<p>આ જ બ્રાઉઝરમાં લિંક ખોલીને સાઇન ઇન કરો. વિનંતી ન કરી હોય તો આ સંદેશ અવગણો.</p><a href="{{ .ConfirmationURL }}">BriefReady માં સાઇન ઇન કરો</a>
+{{ else if eq .RedirectTo "http://127.0.0.1:3000/api/account?lang=Tamil" "http://127.0.0.1:3421/api/account?lang=Tamil" (printf "%s/api/account?lang=Tamil" .SiteURL) }}
+<p>இதே உலாவியில் இணைப்பைத் திறந்து உள்நுழையவும். நீங்கள் கோரவில்லை எனில் புறக்கணிக்கவும்.</p><a href="{{ .ConfirmationURL }}">BriefReady இல் உள்நுழையவும்</a>
+{{ else if eq .RedirectTo "http://127.0.0.1:3000/api/account?lang=Telugu" "http://127.0.0.1:3421/api/account?lang=Telugu" (printf "%s/api/account?lang=Telugu" .SiteURL) }}
+<p>ఇదే బ్రౌజర్‌లో లింక్ తెరిచి సైన్ ఇన్ చేయండి. మీరు కోరకపోతే సందేశాన్ని విస్మరించండి.</p><a href="{{ .ConfirmationURL }}">BriefReady లో సైన్ ఇన్ చేయండి</a>
+{{ else if eq .RedirectTo "http://127.0.0.1:3000/api/account?lang=Japanese" "http://127.0.0.1:3421/api/account?lang=Japanese" (printf "%s/api/account?lang=Japanese" .SiteURL) }}
+<p>同じブラウザでリンクを開き、ログインしてください。お心当たりがない場合はこのメールを破棄してください。</p><a href="{{ .ConfirmationURL }}">BriefReady にログイン</a>
+{{ else }}
+<p>Open this link in the same browser to sign in. Ignore this message if you did not request it.</p><a href="{{ .ConfirmationURL }}">Sign in to BriefReady</a>
+{{ end }}

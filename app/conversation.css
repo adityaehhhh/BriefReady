@@ -1,0 +1,220 @@
+.conversation {
+  overflow-wrap: anywhere;
+}
+.conversation nav.line {
+  margin: 0 auto;
+}
+.conversation main {
+  padding-block: 32px 76px;
+}
+.conversation .desk {
+  max-width: 870px;
+}
+.conversation .handset {
+  max-width: 620px;
+}
+.conversation h1 {
+  font-size: clamp(32px, 4vw, 46px);
+  margin: 12px 0;
+}
+.conversation h2 {
+  margin: 0 0 16px;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.conversation h3 {
+  margin: 18px 0 8px;
+  font-size: 18px;
+}
+.conversation section {
+  margin: 16px 0;
+  box-shadow: 0 4px 12px #17213c05;
+}
+.conversation a,
+.roundLink {
+  font-weight: 600;
+  color: var(--blue);
+  cursor: pointer;
+}
+.conversation header a {
+  color: inherit;
+}
+.conversation a:hover,
+.roundLink:hover {
+  text-decoration: underline;
+}
+.conversation :is(label, small) {
+  display: block;
+  margin: 9px 0;
+}
+.conversation label {
+  font-weight: 600;
+}
+.conversation :is(input:not([type="radio"], [type="checkbox"]), textarea) {
+  font: inherit;
+  display: block;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  width: 100%;
+  margin: 7px 0 14px;
+}
+.conversation textarea {
+  min-height: 100px;
+}
+.conversation :is([type="radio"], [type="checkbox"]) {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--blue);
+  vertical-align: middle;
+  margin-right: 6px;
+}
+.conversation .columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(335px, 1fr);
+  align-items: start;
+  gap: 28px;
+  margin-top: 28px;
+}
+.conversation .phone {
+  min-width: 0;
+  border: 6px solid var(--ink);
+  padding: 18px 12px;
+  border-radius: 34px;
+  position: sticky;
+  top: 16px;
+  max-height: 92vh;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.conversation .phone:before {
+  content: "";
+  display: block;
+  width: 68px;
+  background: var(--ink);
+  height: 5px;
+  border-radius: 10px;
+  margin: 0 auto 12px;
+}
+.conversation .phone section {
+  padding: 15px;
+}
+.conversation .phone > b,
+.eyebrow {
+  font-size: 13px;
+  color: var(--blue);
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.conversation details {
+  margin: 17px 0;
+}
+.conversation summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--blue);
+}
+.conversation .fact,
+.conversation .topic {
+  border-top: 1px solid var(--line);
+  padding: 9px 0;
+}
+.conversation .fact b,
+.conversation del {
+  display: block;
+}
+.conversation .fact,
+.conversation blockquote,
+.conversation p {
+  white-space: pre-wrap;
+}
+.conversation del {
+  background: #ffd3dc;
+  color: #17213c;
+}
+.conversation .numbers {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.conversation .numbers button {
+  border: 1px solid var(--line);
+  border-radius: 50px;
+  padding: 6px 12px;
+}
+.conversation .numbers button[aria-pressed="true"] {
+  background: #2747d9;
+  color: white;
+}
+.conversation .choice {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  font-weight: 400;
+}
+.conversation .choice:has(:checked) {
+  border-color: var(--blue);
+  background: color-mix(in srgb, var(--blue) 6%, var(--card));
+}
+.conversation .primary {
+  margin-top: 14px;
+  min-height: 46px;
+}
+.conversation .compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.conversation .compare > div {
+  background: var(--paper);
+  padding: 10px;
+  border-radius: 8px;
+  min-width: 0;
+}
+.conversation .compare > div + div {
+  border-left: 3px solid var(--blue);
+}
+.conversation [role="alert"] {
+  position: sticky;
+  top: 6px;
+  background: #ffe9a3;
+  color: #17213c;
+  padding: 12px;
+  z-index: 3;
+  border-radius: 9px;
+}
+.conversation [role="alert"] button {
+  color: #2747d9;
+}
+.conversation .confirm {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 12px;
+}
+@media (max-width: 800px) {
+  .conversation .columns {
+    display: block;
+  }
+  .conversation .phone {
+    position: static;
+    max-height: none;
+    margin-top: 28px;
+  }
+  .conversation nav.line {
+    height: auto;
+    min-height: 68px;
+    padding-block: 10px;
+  }
+  .conversation .compare {
+    grid-template-columns: 1fr;
+  }
+  .conversation .handset {
+    padding-top: 14px;
+  }
+}
